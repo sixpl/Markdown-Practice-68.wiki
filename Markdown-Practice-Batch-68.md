@@ -29,7 +29,7 @@ In this class, we are going to learn the following
 
 To get more information, please contact saket on the following email:
 
-[Click here to send an email to Saket](mailto:saket@ect.co.in)
+[Click here to send an email to Saket](mailto: saket@ect.co.in)
 
 
 
