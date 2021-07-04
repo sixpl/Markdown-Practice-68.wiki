@@ -21,4 +21,16 @@ In this class, we are going to learn the following
 
 ![200 Notes Bundle](https://github.com/sixpl/Markdown-Practice-68/blob/main/2000%20Notes.jpg)
 
+## How to add a link
+
+[Content Writing Course](https://ect.co.in/content-writing-courses/)
+
+# Contact Us
+
+To get more information, please contact saket on the following email:
+
+[Click here to send an email to Saket](mailto:saket@ect.co.in)
+
+
+
 
