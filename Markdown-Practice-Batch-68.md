@@ -19,3 +19,6 @@ In this class, we are going to learn the following
 
 ## How to Upload Image 
 
+![200 Notes Bundle](https://github.com/sixpl/Markdown-Practice-68/blob/main/2000%20Notes.jpg)
+
+
